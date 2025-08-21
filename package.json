@@ -1,0 +1,22 @@
+{
+  "name": "lsky",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc && vite build",
+    "preview": "vite preview"
+  },
+  "devDependencies": {
+    "typescript": "~5.8.3",
+    "vite": "^6.3.5",
+    "vite-plugin-vue2": "^2.0.3"
+  },
+  "dependencies": {
+    "firebase": "^12.1.0",
+    "gsap": "^3.13.0",
+    "vue": "^2.7.16",
+    "vue-template-compiler": "^2.7.16"
+  }
+}
