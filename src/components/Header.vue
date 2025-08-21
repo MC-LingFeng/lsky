@@ -5,7 +5,7 @@
         <!-- Logo -->
         <div class="nav__brand">
           <a href="#" class="nav__logo">
-            <span class="nav__logo-text">FlowFest</span>
+            <span class="nav__logo-text">LvShun</span>
             <span class="nav__logo-year">2025</span>
           </a>
         </div>
@@ -28,7 +28,7 @@
 
         <!-- CTA Button -->
         <div class="nav__cta">
-          <a href="#tickets" class="btn btn-primary">Buy Tickets</a>
+          <a href="https://github.com/MC-LingFeng/lsky" target="_blank" class="btn btn-primary">Give Star</a>
         </div>
 
         <!-- Mobile Menu Button -->
@@ -63,7 +63,7 @@
             <a href="#faq" class="nav__mobile-link" @click="closeMobileMenu">FAQ</a>
           </li>
           <li class="nav__mobile-item">
-            <a href="#tickets" class="btn btn-primary btn-lg" @click="closeMobileMenu">Buy Tickets</a>
+            <a href="#tickets" class="btn btn-primary btn-lg" @click="closeMobileMenu">Give Star</a>
           </li>
         </ul>
       </div>
@@ -108,6 +108,9 @@ export default {
     closeMobileMenu() {
       this.isMobileMenuOpen = false
       this.animateMobileMenuClose()
+    },
+    gotoStar(){
+      window.open('https://github.com/MC-LingFeng/lsky', '_blank')
     },
     animateHeader() {
       gsap.fromTo('.nav__brand', 
@@ -172,7 +175,7 @@ export default {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  padding: var(--spacing-4) 0;
+  /* padding: var(--spacing-4) 0; */
   min-height: 70px;
 }
 

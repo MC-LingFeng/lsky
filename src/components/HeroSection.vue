@@ -9,13 +9,13 @@
       <div class="hero__content">
         <!-- Event Info -->
         <div class="hero__info">
-          <span class="hero__date">Friday 8th August, Manchester, UK</span>
+          <span class="hero__date">吕顺 | 构建用户体验的前端工程师</span>
         </div>
 
         <!-- Main Headline -->
         <div class="hero__headline">
           <AnimatedText 
-            :text="`Webflow chat,\nfestival vibes,\ngood times.`"
+            :text="`Lv Shun's Nexus:\nWhere Frontend Craftsmanship Meets\nVisual Finesse`"
             animation-type="fadeUp"
             class-name="hero__title"
             :delay="0.5"
@@ -26,7 +26,7 @@
         <!-- Subtitle -->
         <div class="hero__subtitle">
           <AnimatedText 
-            text="FlowFest is back."
+            text="Welcome to explore my journey!"
             animation-type="slideIn"
             class-name="hero__subtitle-text"
             :delay="1.5"
@@ -37,8 +37,8 @@
         <!-- Description -->
         <div class="hero__description">
           <p class="hero__description-text">
-            It's like a conference, but it's outside, with steel drums, pints and way cooler vibes. 
-            Listen to web design & dev talks whilst having a belting time.
+            嗨，我是 吕顺！一个对打造 交互式、动态、像素级完美 数字体验充满热情的前端开发者。<br>
+            我相信代码不仅仅是功能，更是连接用户与价值的桥梁。我热衷于利用 Vue.js / React 生态系统 来创建既美观又极具功能性的解决方案。
           </p>
         </div>
 
@@ -253,7 +253,7 @@ export default {
 }
 
 .hero__info {
-  margin-bottom: var(--spacing-6);
+  margin-top: var(--spacing-6);
 }
 
 .hero__date {

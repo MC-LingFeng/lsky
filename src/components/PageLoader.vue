@@ -19,7 +19,7 @@
 
       <!-- Loading Text -->
       <div class="page-loader__text" ref="loadingText">
-        Loading FlowFest Experience...
+        Loading Lv Shun's Online Resume...
       </div>
     </div>
 
@@ -37,7 +37,7 @@ export default {
   name: 'PageLoader',
   data() {
     return {
-      logoText: 'FlowFest'.split(''),
+      logoText: "Resume".split(''),
       isHidden: false,
       progress: 0
     }
