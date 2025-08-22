@@ -44,12 +44,7 @@
 
         <!-- CTA Buttons -->
         <div class="hero__actions">
-          <a href="#tickets" class="btn btn-primary btn-lg hero__cta">
-            Buy Tickets
-          </a>
-          <a href="#about" class="btn btn-outline btn-lg hero__cta">
-            Learn More
-          </a>
+          <Logo />
         </div>
 
         <!-- Sponsors -->
@@ -78,23 +73,20 @@
     </div>
 
     <!-- Scroll Indicator -->
-    <div class="hero__scroll">
-      <div class="hero__scroll-indicator">
-        <span class="hero__scroll-text">SCROLL</span>
-        <div class="hero__scroll-line"></div>
-      </div>
-    </div>
+   
   </section>
 </template>
 
 <script>
 import { gsap } from 'gsap'
 import AnimatedText from './AnimatedText.vue'
+import Logo from './Logo.vue'
 
 export default {
   name: 'HeroSection',
   components: {
-    AnimatedText
+    AnimatedText,
+    Logo
   },
   mounted() {
     this.initAnimations()

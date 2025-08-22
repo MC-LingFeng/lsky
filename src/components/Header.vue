@@ -5,7 +5,10 @@
         <!-- Logo -->
         <div class="nav__brand">
           <a href="#" class="nav__logo">
-            <span class="nav__logo-text">LvShun</span>
+           
+            <span class="nav__logo-text">
+              LvShun
+            </span>
             <span class="nav__logo-year">2025</span>
           </a>
         </div>
@@ -73,13 +76,16 @@
 
 <script>
 import { gsap } from 'gsap'
+import Logo from './Logo.vue'
 
 export default {
   name: 'Header',
-  data() {
+ 
+  data(props) {
+    
     return {
       isScrolled: false,
-      isMobileMenuOpen: false
+      isMobileMenuOpen: false,
     }
   },
   mounted() {

@@ -6,7 +6,7 @@
     <!-- Main App Content -->
     <div class="app-content" :class="{ 'app-content--loaded': !showLoader }">
       <!-- Navigation Header -->
-      <Header />
+      <Header value="showLoader" />
       
       <!-- Main Content -->
       <main class="main-content">
@@ -37,6 +37,7 @@ import FeaturesSection from './components/FeaturesSection.vue'
 import FAQSection from './components/FAQSection.vue'
 import Footer from './components/Footer.vue'
 import PageLoader from './components/PageLoader.vue'
+import Logo from './components/Logo.vue'
 
 export default {
   name: 'App',
@@ -47,7 +48,8 @@ export default {
     FeaturesSection,
     FAQSection,
     Footer,
-    PageLoader
+    PageLoader,
+    Logo
   },
   data() {
     return {

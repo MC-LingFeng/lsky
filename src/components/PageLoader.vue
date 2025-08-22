@@ -1,9 +1,15 @@
 <template>
+  <div>
+
   <div class="page-loader" :class="{ 'page-loader--hidden': isHidden }">
+    
     <div class="page-loader__content">
       <!-- Logo Animation -->
+      
+          <Logo />
       <div class="page-loader__logo">
         <div class="page-loader__logo-text">
+          
           <span class="page-loader__logo-char" v-for="(char, index) in logoText" :key="index">
             {{ char }}
           </span>
@@ -28,13 +34,17 @@
       <div class="page-loader__particle" v-for="n in 20" :key="n"></div>
     </div>
   </div>
+  </div>
 </template>
 
 <script>
 import { gsap } from 'gsap'
-
+import Logo from './Logo.vue'
 export default {
   name: 'PageLoader',
+  components: {
+    Logo
+  },
   data() {
     return {
       logoText: "Resume".split(''),
@@ -43,7 +53,9 @@ export default {
     }
   },
   mounted() {
+    document.body.style.overflow = 'hidden'
     this.initAnimation()
+
   },
   methods: {
     initAnimation() {
@@ -180,11 +192,16 @@ export default {
       const tl = gsap.timeline()
 
       // Hide elements in reverse order
-      tl.to('.page-loader__text', {
+      tl
+      .to('.page-loader__text', {
         opacity: 0,
         y: -20,
         duration: 0.3,
         ease: 'power2.in'
+      }).to('#playPause', {
+        opacity: 0,
+        duration: 0.5,
+        ease: 'power2.inOut'
       })
       .to('.page-loader__progress', {
         opacity: 0,
@@ -219,6 +236,7 @@ export default {
         ease: 'power2.inOut',
         onComplete: () => {
           this.isHidden = true
+          document.body.style.overflow = 'auto'
           this.$emit('loaded')
         }
       })
@@ -228,7 +246,14 @@ export default {
 </script>
 
 <style scoped>
+#playPause {
+  width: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
 .page-loader {
+
   position: fixed;
   top: 0;
   left: 0;
